@@ -1,0 +1,400 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* SCROLL */
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* HEADER */
+
+header{
+    background-color: #2e8b57;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo h1{
+    font-size: 35px;
+}
+
+.logo p{
+    margin-top: 5px;
+}
+
+.carrito{
+    background-color: white;
+    color: #2e8b57;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* MENU (ARREGLADO) */
+
+nav{
+    background-color: #1f5e3b;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 15px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    background-color: rgba(255,255,255,0.3);
+    color: yellow;
+}
+
+/* BUSQUEDA */
+
+.busqueda{
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.busqueda input{
+    width: 50%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid gray;
+}
+
+.busqueda button{
+    padding: 12px 20px;
+    border: none;
+    background-color: #2e8b57;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero{
+    background-image: url('img/VERDURAS.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    padding-left: 135px;
+    color: rgb(250, 250, 250);
+}
+
+.hero-texto{
+    background-color: rgba(0,0,0,0.5);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.hero-texto h2{
+    font-size: 45px;
+}
+
+.hero-texto p{
+    margin-top: 15px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.hero button{
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero button:hover{
+    background-color: #246b45;
+}
+
+/* CATEGORIAS */
+
+.categorias{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.categoria{
+    background-color: #2e8b57;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 180px;
+    text-align: center;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.categoria:hover{
+    background-color: #246b45;
+}
+
+/* TITULOS */
+
+.titulo{
+    text-align: center;
+    margin-top: 40px;
+    font-size: 25px;
+}
+
+/* PRODUCTOS */
+
+.productos{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.producto{
+    background-color: white;
+    width: 250px;
+    margin: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+    animation: aparecer 1s;
+}
+
+.producto:hover{
+    transform: scale(1.05);
+}
+
+.producto img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.producto h3{
+    margin: 15px;
+}
+
+.producto p{
+    margin-left: 15px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.producto button{
+    margin: 15px;
+    width: calc(100% - 30px);
+    padding: 12px;
+    border: none;
+    background-color: #2e8b57;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.producto button:hover{
+    background-color: #246b45;
+}
+
+/* ANIMACION */
+
+@keyframes aparecer{
+
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+
+}
+
+/* PROMOCIONES */
+.promo{
+    position: relative;
+    border: 2px solid #ff4d4d;
+}
+
+.etiqueta{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* etiquetas diferentes */
+.promo:nth-child(2) .etiqueta{
+    background-color: orange;
+}
+
+.promo:nth-child(3) .etiqueta{
+    background-color: green;
+}
+
+/* CONTACTO */
+
+.contacto{
+    background-color: white;
+    padding: 60px;
+    text-align: center;
+}
+
+.contacto h2{
+    margin-bottom: 30px;
+    font-size: 35px;
+}
+
+form{
+    width: 60%;
+    margin: auto;
+}
+
+form input,
+form textarea{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    font-size: 16px;
+}
+
+form textarea{
+    height: 120px;
+}
+
+form button{
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover{
+    background-color: #246b45;
+}
+
+/* FOOTER */
+
+footer{
+    background-color: #1f5e3b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p{
+    margin-top: 10px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 60px;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+/*PERFIL Y CARRITO */
+.pagina-simple{
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.card-simple{
+    background-color: white;
+    width: 80%;
+    max-width: 700px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.card-simple img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.card-simple table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.card-simple table th,
+.card-simple table td{
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.card-simple table th{
+    background-color: #2e8b57;
+    color: white;
+}
+
+.card-simple button{
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    background-color: #2e8b57;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.card-simple button:hover{
+    background-color: #246b45;
+}
